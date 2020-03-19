@@ -3,6 +3,8 @@
 * Yong Liu,Yingtai Xiao,Qiong Wu,Chunyan Miao,Juyong Zhang,Binqiang Zhao,Haihong Tang.
 Diversified Interactive Recommendation with Implicit Feedback. AAAI 2020
 
+* Jingwen Ye, Yixin Ji, Xinchao Wang, Xin Gao, Mingli Song. Data-Free Knowledge Amalgamation via Group-Stack Dual-GAN. CVPR 2020
+
 * Ya Zhao,Rui Xu,Xinchao Wang,Peng Hou,Haihong Tang,Mingli Song.
 Hearing Lips: Improving Lip Reading by Distilling Speech Recognizers. AAAI 2020
 
@@ -10,7 +12,17 @@ Hearing Lips: Improving Lip Reading by Distilling Speech Recognizers. AAAI 2020
 
 * Zhao Li, Chenyi Lei, Pengcheng Zou, Donghui Ding, Shichang Hu, Zehong Hu, Shouling Ji and Jianliang Gao. Attention with Long-term Interval-Based Gated Recurrent Units for Modeling Sequential User Behaviors, DASFAA 2020
 
+* Where Does It Exist: Spatio-Temporal Video Grounding for Multi-Form Sentences, CVPR 2020
+
+* Weakly-Supervised Video Moment Retrieval via Semantic Completion Network, AAAI 2020
+
 * Xusong Chen, Dong Liu, Chenyi Lei, Rui Li, Zheng-Jun Zha, Zhiwei Xiong. BERT4SessRec: Content-based video relevance prediction with bidirectional encoder representations from transformer. MM. pp 2597-2601. Nice, France. Oct 21-25, 2019. (Winner of the Content-Based Video Relevance Prediction Challenge)
+
+* Jingwen Ye, Xinchao Wang, Yixin Ji, Kairi Ou, Mingli Song. Amalgamating Filtered Knowledge: Learning Task-customized Student from Multi-task Teachers. IJCAI 2019
+
+* Jingwen Ye, Yongcheng Jing, Xinchao Wang, Kairi Ou, Dacheng Tao, Mingli Song. Edge-Sensitive Human Cutout with Hierarchical Granularity and Loopy Matting Guidance. IEEE TRANSACTIONS ON IMAGE PROCESSING
+
+* Jingwen Ye, Yixin Ji, Xinchao Wang, Kairi Ou, Dapeng Tao, Mingli Song. Student Becoming the Master: Knowledge Amalgamation for Joint Scene Parsing, Depth Estimation, and More. CVPR 2019
 
 * Rong Xiao, Jianhui Ji, Baoliang Cui, Haihong Tang, Wenwu Ou, Yanghua Xiao, Jiwei Tan, Xuan Ju. Weakly Supervised Co-Training of Query Rewriting andSemantic Matching for e-Commerce, WSDM 2019.
 
