@@ -16,6 +16,8 @@ Hearing Lips: Improving Lip Reading by Distilling Speech Recognizers. AAAI 2020
 
 * Weakly-Supervised Video Moment Retrieval via Semantic Completion Network, AAAI 2020
 
+* Tong Zhang, Baoliang Cui, Zhen Cui, Haikuan Huang, Jian Yang, Hongbo Deng, Bo Zheng. Cross-Graph Convolution Learning for Large-Scale Text-Picture Shopping Guide in E-Commerce Search, ICDE 2020
+
 * Xusong Chen, Dong Liu, Chenyi Lei, Rui Li, Zheng-Jun Zha, Zhiwei Xiong. BERT4SessRec: Content-based video relevance prediction with bidirectional encoder representations from transformer. MM. pp 2597-2601. Nice, France. Oct 21-25, 2019. (Winner of the Content-Based Video Relevance Prediction Challenge)
 
 * Jingwen Ye, Xinchao Wang, Yixin Ji, Kairi Ou, Mingli Song. Amalgamating Filtered Knowledge: Learning Task-customized Student from Multi-task Teachers. IJCAI 2019
