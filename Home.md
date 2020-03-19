@@ -5,20 +5,19 @@
 # ACCEPTED
 * Chenyi Lei, Lei Wu, Dong Liu, Zhao Li, Guoxin Wang, Haihong Tang, Houqiang Li. Multi-question learning for visual question answering. AAAI. New York, NY, USA. Feb 7-12, 2020.
 
-* Zhao Li, Chenyi Lei, Pengcheng Zou, Donghui Ding, Shichang Hu, Zehong Hu, Shouling Ji and Jianliang Gao, Attention with Long-term Interval-Based Gated Recurrent Units for Modeling Sequential User Behaviors, DASFAA 2020
+* Zhao Li, Chenyi Lei, Pengcheng Zou, Donghui Ding, Shichang Hu, Zehong Hu, Shouling Ji and Jianliang Gao. Attention with Long-term Interval-Based Gated Recurrent Units for Modeling Sequential User Behaviors, DASFAA 2020
 
 * Xusong Chen, Dong Liu, Chenyi Lei, Rui Li, Zheng-Jun Zha, Zhiwei Xiong. BERT4SessRec: Content-based video relevance prediction with bidirectional encoder representations from transformer. MM. pp 2597-2601. Nice, France. Oct 21-25, 2019. (Winner of the Content-Based Video Relevance Prediction Challenge)
 
 * Rong Xiao, Jianhui Ji, Baoliang Cui, Haihong Tang, Wenwu Ou, Yanghua Xiao, Jiwei Tan, Xuan Ju. Weakly Supervised Co-Training of Query Rewriting andSemantic Matching for e-Commerce, WSDM 2019.
 
-* Chenyi Lei, Zhao Li and Shouling Ji, TiSSA: A Time Slice Self-Attention Approach for Modeling Sequential User Behaviors, WWW 2019
+* Chenyi Lei, Zhao Li and Shouling Ji. TiSSA: A Time Slice Self-Attention Approach for Modeling Sequential User Behaviors, WWW 2019
 
-* Chenyi Lei, Dong Liu, Weiping Li, Zheng-Jun Zha, Houqiang Li, Comparative deep learning of hybrid representations for image recommendations, CVPR 2016
+* Chenyi Lei, Dong Liu, Weiping Li, Zheng-Jun Zha, Houqiang Li. Comparative deep learning of hybrid representations for image recommendations, CVPR 2016
 
-* Chenyi Lei, Dong Liu, Weiping Li, Social diffusion analysis with common-interest model for image annotation, IEEE Transactions on Multimedia 2015
+* Chenyi Lei, Dong Liu, Weiping Li. Social diffusion analysis with common-interest model for image annotation, IEEE Transactions on Multimedia 2015
 
-* Chenyi Lei, Dong Liu, Image annotation via social diffusion analysis with common interests, ICMEW 2014
-
+* Chenyi Lei, Dong Liu. Image annotation via social diffusion analysis with common interests, ICMEW 2014
 
 # Under Review
 
