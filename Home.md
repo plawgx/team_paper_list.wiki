@@ -14,6 +14,10 @@ Hearing Lips: Improving Lip Reading by Distilling Speech Recognizers. AAAI 2020
 
 * Rong Xiao, Jianhui Ji, Baoliang Cui, Haihong Tang, Wenwu Ou, Yanghua Xiao, Jiwei Tan, Xuan Ju. Weakly Supervised Co-Training of Query Rewriting andSemantic Matching for e-Commerce, WSDM 2019.
 
+* Ryuichi Takanobu, Tao Zhuang, Minlie Huang, Jun Feng, Haihong Tang, Bo Zheng.
+Aggregating E-commerce Search Results from Heterogeneous Sources via Hierarchical Reinforcement
+Learning. www 2019
+
 * Chenyi Lei, Zhao Li and Shouling Ji. TiSSA: A Time Slice Self-Attention Approach for Modeling Sequential User Behaviors, WWW 2019
 
 * Yatao Yang, Jun Tan, Hongbo Deng, Zibin Zheng, Yutong Lu, Xiangke Liao: An Active and Deep Semantic Matching Framework for Query Rewrite in E-Commercial Search Engine, CIKM2019
