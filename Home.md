@@ -24,6 +24,9 @@ Learning. www 2019
 
 * Sihang Jiang,Jiaqing Liang,Yanghua Xiao,Haihong Tang,Haikuan Huang,Jun Tan.Towards the Completion of a Domain-Specific Knowledge Base with Emerging Query Terms, ICDE2019
 
+*Qianlong Liu, Baoliang Cui, Zhongyu Wei, Baolin Peng, Haikuan Huang, Hongbo Deng, Jianye Hao, Xuanjing Huang, Kam-Fai Wong:
+Building Personalized Simulator for Interactive Search. IJCAI 2019: 5109-5115
+
 * Shi-Yong Chen, Yang Yu, Qing Da , Jun Tan , Hai-Kuan Huang and Hai-Hong Tang,"Stablizing Reinforcement Learning in Dynamic Environment with Application to Online Recommendation, KDD2018
 
 * Chenyi Lei, Dong Liu, Weiping Li, Zheng-Jun Zha, Houqiang Li. Comparative deep learning of hybrid representations for image recommendations, CVPR 2016
@@ -32,21 +35,5 @@ Learning. www 2019
 
 * Chenyi Lei, Dong Liu. Image annotation via social diffusion analysis with common interests, ICMEW 2014
 
-# Under Review
-
-* Jiale Chen, Xu Tan, Zhibo Chen, Chaowei Shan, Chenyi Lei, Sen Liu, Tao Qin, Haibing Ren, VESR-Wild: A Large-Scale Benchmark Dataset for Video Enhancement and Super-Resolution, submitted to ECCV 2020.
-
-* Xusong Chen, Chenyi Lei, Dong Liu, Guoxin Wang, Haihong Tang, Zheng-Jun Zha, Houqiang Li. E-Commerce Storytelling Recommendation Using Attentional Domain-Transfer Network and Adversarial Pre-Training, submitted to KDD 2020.
-
-* Zixuan Ke, Bofang Li, Haochuan Sun, Hongbo Deng, Rong Xiao, JIanhui Ji, Jiawei Wu, Kun Zhao, Baole Ai and Yanghua Xiao.Neighbor-BERT: A Semantic Matching Model for E-Commerce, submitted to KDD 2020.
-
-* Xichuan Niu, Bofang Li, Chenliang Li, Rong Xiao, Haochuan Sun, Hongbo Deng, Zhenzhong Chen.A Dual Heterogeneous Graph Attention Network to Improve Long-Tail Performance for Shop Search in E-Commerce, submitted to KDD 2020
-
-* Cheng Zhao, Chenliang Li, Rong Xiao, Hongbo Deng and Aixin Sun.CATN: Cross-Domain Recommendation for Cold-Start Users via Aspect Transfer Network, submitted to SIGIR 2020
-
-* Zhihong Chen, Rong Xiao, Chenliang Li, Gangfeng Ye, Haochuan Sun and Hongbo Deng. ESAM: Discriminative Domain Adaptation with Non-Displayed Items to Improve Long-Tail Performance, submitted to SIGIR 2020
-
-* Xichuan Niu, Bofang Li, Chenliang Li, Rong Xiao, Haochuan Sun, Hongbo Deng, 
-Zhenzhong Chen. Gated Heterogeneous Graph Representation Learning for Shop Search in E-Commerce , submitted to SIGIR 2020
 
 
