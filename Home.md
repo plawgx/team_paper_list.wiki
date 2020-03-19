@@ -1,7 +1,4 @@
 
-
-
-
 # ACCEPTED
 * Chenyi Lei, Lei Wu, Dong Liu, Zhao Li, Guoxin Wang, Haihong Tang, Houqiang Li. Multi-question learning for visual question answering. AAAI. New York, NY, USA. Feb 7-12, 2020.
 
@@ -12,6 +9,12 @@
 * Rong Xiao, Jianhui Ji, Baoliang Cui, Haihong Tang, Wenwu Ou, Yanghua Xiao, Jiwei Tan, Xuan Ju. Weakly Supervised Co-Training of Query Rewriting andSemantic Matching for e-Commerce, WSDM 2019.
 
 * Chenyi Lei, Zhao Li and Shouling Ji. TiSSA: A Time Slice Self-Attention Approach for Modeling Sequential User Behaviors, WWW 2019
+
+* Yatao Yang, Jun Tan, Hongbo Deng, Zibin Zheng, Yutong Lu, Xiangke Liao: An Active and Deep Semantic Matching Framework for Query Rewrite in E-Commercial Search Engine, CIKM2019
+
+* Sihang Jiang,Jiaqing Liang,Yanghua Xiao,Haihong Tang,Haikuan Huang,Jun Tan.Towards the Completion of a Domain-Specific Knowledge Base with Emerging Query Terms, ICDE2019
+
+* Shi-Yong Chen, Yang Yu, Qing Da , Jun Tan , Hai-Kuan Huang and Hai-Hong Tang,"Stablizing Reinforcement Learning in Dynamic Environment with Application to Online Recommendation, KDD2018
 
 * Chenyi Lei, Dong Liu, Weiping Li, Zheng-Jun Zha, Houqiang Li. Comparative deep learning of hybrid representations for image recommendations, CVPR 2016
 
