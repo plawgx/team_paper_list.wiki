@@ -24,8 +24,11 @@ Learning. www 2019
 
 * Sihang Jiang,Jiaqing Liang,Yanghua Xiao,Haihong Tang,Haikuan Huang,Jun Tan.Towards the Completion of a Domain-Specific Knowledge Base with Emerging Query Terms, ICDE2019
 
-*Qianlong Liu, Baoliang Cui, Zhongyu Wei, Baolin Peng, Haikuan Huang, Hongbo Deng, Jianye Hao, Xuanjing Huang, Kam-Fai Wong:
+* Qianlong Liu, Baoliang Cui, Zhongyu Wei, Baolin Peng, Haikuan Huang, Hongbo Deng, Jianye Hao, Xuanjing Huang, Kam-Fai Wong:
 Building Personalized Simulator for Interactive Search. IJCAI 2019: 5109-5115
+
+* Fei Xiao, Zhen Wang, Haikuan Huang, Jun Huang, Xi Chen, Hongbo Deng, Minghui Qiu, Xiaoli Gong:
+AliISA: Creating an Interactive Search Experience in E-commerce Platforms. SIGIR 2019: 1305-1308
 
 * Shi-Yong Chen, Yang Yu, Qing Da , Jun Tan , Hai-Kuan Huang and Hai-Hong Tang,"Stablizing Reinforcement Learning in Dynamic Environment with Application to Online Recommendation, KDD2018
 
