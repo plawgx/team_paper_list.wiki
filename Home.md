@@ -8,7 +8,7 @@ Diversified Interactive Recommendation with Implicit Feedback. AAAI 2020
 * Ya Zhao,Rui Xu,Xinchao Wang,Peng Hou,Haihong Tang,Mingli Song.
 Hearing Lips: Improving Lip Reading by Distilling Speech Recognizers. AAAI 2020
 
-* Chenyi Lei, Lei Wu, Dong Liu, Zhao Li, Guoxin Wang, Haihong Tang, Houqiang Li. Multi-question learning for visual question answering. AAAI. New York, NY, USA. Feb 7-12, 2020.
+* Chenyi Lei, Lei Wu, Dong Liu, Zhao Li, Guoxin Wang, Haihong Tang, Houqiang Li. Multi-question learning for visual question answering. AAAI 2020
 
 * Zhao Li, Chenyi Lei, Pengcheng Zou, Donghui Ding, Shichang Hu, Zehong Hu, Shouling Ji and Jianliang Gao. Attention with Long-term Interval-Based Gated Recurrent Units for Modeling Sequential User Behaviors, DASFAA 2020
 
