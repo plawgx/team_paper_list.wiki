@@ -24,6 +24,8 @@
 
 # Under Review
 
+* Jiale Chen, Xu Tan, Zhibo Chen, Chaowei Shan, Chenyi Lei, Sen Liu, Tao Qin, Haibing Ren, VESR-Wild: A Large-Scale Benchmark Dataset for Video Enhancement and Super-Resolution, submitted to ECCV 2020.
+
 * Xusong Chen, Chenyi Lei, Dong Liu, Guoxin Wang, Haihong Tang, Zheng-Jun Zha, Houqiang Li. E-Commerce Storytelling Recommendation Using Attentional Domain-Transfer Network and Adversarial Pre-Training, submitted to KDD 2020.
 
 * Zixuan Ke, Bofang Li, Haochuan Sun, Hongbo Deng, Rong Xiao, JIanhui Ji, Jiawei Wu, Kun Zhao, Baole Ai and Yanghua Xiao.Neighbor-BERT: A Semantic Matching Model for E-Commerce, submitted to KDD 2020.
